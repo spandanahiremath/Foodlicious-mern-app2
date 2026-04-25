@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🍽️ Foodlicious — MERN Full Stack
 
 India's #1 Fresh Food App — React + Express + MongoDB + Google OAuth
@@ -202,3 +203,7 @@ Landing → Login (Google) → Onboarding (6 steps) → Home
                                                     ├── My Orders → Review
                                                     └── Profile → Preferences
 ```
+=======
+# Foodlicious-mern-app2
+This is MERN Stack Ecommerce Project Made to Teach MERN Stack on YouTube
+>>>>>>> 3da2659ee08821b0d1c8c01a4d3216483b6a1c01
